@@ -1,0 +1,100 @@
+/* =========================
+   GENERAL PAGE STYLE
+========================= */
+body {
+    font-family: Arial, sans-serif;
+    background: #f2f4f8;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+/* =========================
+   HEADER SECTION
+========================= */
+header {
+    background: #1e3a5f;
+    color: white;
+    padding: 25px 15px;
+}
+
+/* Title */
+h1 {
+    margin: 10px 0 5px;
+    font-size: 24px;
+}
+
+h2 {
+    margin: 5px 0 10px;
+    font-size: 18px;
+    font-weight: normal;
+}
+
+/* =========================
+   LOGO & BADGE
+========================= */
+.logo {
+    width: 100px;
+    margin: 10px;
+}
+
+.badge {
+    width: 90px;
+    margin: 10px;
+}
+
+/* =========================
+   STUDENT NAMES
+========================= */
+header p {
+    margin-top: 10px;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+/* =========================
+   LOGIN & FORM BOX
+========================= */
+.container {
+    background: white;
+    width: 320px;
+    margin: 30px auto;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* Inputs */
+input {
+    width: 90%;
+    padding: 10px;
+    margin: 8px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+/* Buttons */
+button {
+    width: 95%;
+    padding: 10px;
+    background: #1e3a5f;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #16304a;
+}
+
+/* =========================
+   RESULT BOX
+========================= */
+.result {
+    margin-top: 15px;
+    padding: 10px;
+    background: #e8eef6;
+    border-radius: 8px;
+    font-weight: bold;
+}
